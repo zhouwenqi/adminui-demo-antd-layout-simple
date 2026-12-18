@@ -2,7 +2,7 @@
 # yarn lockfile v1
 
 
-"@adminui-dev/antd-layout@^2.0.3":
+"@adminui-dev/antd-layout@^2.0.4":
   version "2.0.4"
   resolved "https://registry.yarnpkg.com/@adminui-dev/antd-layout/-/antd-layout-2.0.4.tgz#91780ebd8c9d92ef8cda0b8cb5e2dacc66a4b7b9"
   integrity sha512-gNl85U+cON1kPY1cTwlsgfB3QHekIZguuGARgsj55BtkgC5sBH52hoM/ksd98Ms//5wHoKwY9k8f/G93cJ/+dg==
